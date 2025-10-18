@@ -13,15 +13,18 @@
   },
   "dependencies": {
     "@astrojs/tailwind": "^6.0.2",
+    "@astrojs/vercel": "^8.0.4",
     "@fontsource/noto-sans-jp": "^5.2.5",
     "@tailwindcss/typography": "^0.5.16",
     "astro": "^5.5.6",
+    "caniuse-lite": "^1.0.30001751",
     "dayjs": "^1.11.13",
     "microcms-js-sdk": "^3.2.0",
     "microcms-rich-editor-handler": "^1.0.1",
     "shiki": "^1.29.2"
   },
   "devDependencies": {
+    "dotenv": "^17.2.3",
     "prettier": "^3.5.3",
     "prettier-plugin-astro": "^0.14.1"
   }
